@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e8e8e8;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    position: relative;
+    width: 92%;
+    margin: 30px auto;
+    background-color: #e8e8e8;
+    border-radius: 14px;
+    padding: 20px 35px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.09);
+}
+
+.nav-inner {
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 55px;
+}
+
+/* ---- LOGO ---- */
+.logo-area {
+    position: absolute;
+    left: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icon-placeholder {
+    width: 44px;
+    height: 50px;
+    background-color: #e2622a;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-placeholder::after {
+    content: "";
+    position: absolute;
+    bottom: -11px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 13px solid #e2622a;
+}
+
+.cutlery {
+    font-size: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.logo-text {
+    font-size: 26px;
+    font-weight: 800;
+    color: #1a1a1a;
+}
+
+/* ---- NAV LINKS ---- */
+.nav-links {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 55px;
+    list-style: none;
+    white-space: nowrap;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #222222;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.nav-links li a:hover {
+    color: #e2622a;
+}
+
+/* ---- ORDER BUTTON ---- */
+.order-btn {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #e2622a;
+    color: #ffffff;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-sizing: border-box;
+    white-space: nowrap;
+}
+
+.order-btn:hover {
+    background-color: #c9531e;
+}
